@@ -80,3 +80,15 @@ class NewThread extends Thread {
 ```
 
 ### Case study to implement above
+
+
+```java 
+//to be implemented 
+```
+
+
+### Exercise 
+
+```java 
+
+```
