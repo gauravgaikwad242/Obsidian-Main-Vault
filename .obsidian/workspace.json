@@ -22,17 +22,17 @@
             }
           },
           {
-            "id": "9f5418404ff6fa85",
+            "id": "957d7425caf89f29",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "java/Roadmap.md",
+                "file": "java/multithreading/java-multithreading-concurrency-performance-optimization/2 Thread Co-ordination.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Roadmap"
+              "title": "2 Thread Co-ordination"
             }
           }
         ],
@@ -93,7 +93,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 221.50355911254883
+    "width": 317.5120544433594
   },
   "right": {
     "id": "c70907c57a1a0c58",
@@ -213,11 +213,21 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "9f5418404ff6fa85",
+  "active": "957d7425caf89f29",
   "lastOpenFiles": [
-    "java/Drawing 2026-07-18 16.34.54.excalidraw.md",
-    "AWS/cloud practitioner/AWS Certified Cloud Practitioner Slides v40.pdf",
+    "java/multithreading/java-multithreading-concurrency-performance-optimization/1 Thread Creation.md",
     "java/Roadmap.md",
+    "AWS/cloud practitioner/AWS Certified Cloud Practitioner Slides v40.pdf",
+    "Project-Reactor/code/udemy/sec11/Lec01SinkOne.java",
+    "Project-Reactor/code/udemy/sec11/Lec02SinkUnicast.java",
+    "Project-Reactor/code/udemy/sec11/Lec03SinkThreadSafety.java",
+    "Project-Reactor/code/udemy/sec11/Lec04SinkMulti.java",
+    "Project-Reactor/code/udemy/sec11/Lec07SlackDemo.java",
+    "Project-Reactor/code/udemy/sec10/Lec04RetryWhenAdvanced.java",
+    "Project-Reactor/code/udemy/sec08/Lec03Merge.java",
+    "Project-Reactor/code/udemy/sec08/Lec05CombineLatest.java",
+    "Project-Reactor/code/udemy/sec06/Lec07FluxInterval.java",
+    "java/Drawing 2026-07-18 16.34.54.excalidraw.md",
     "core-java/images/Pasted Image 20260718163513_923.png",
     "core-java/images/folio-a4-landscape (1).png",
     "Links.md",
@@ -251,15 +261,6 @@
     "core-java/images/Pasted image 20260718160147.png",
     "core-java/images/Pasted image 20260718160023.png",
     "core-java/images/Pasted image 20260718155940.png",
-    "Untitled.base",
-    "Untitled",
-    "Artificial Intelligence",
-    "java/multithreading/java-multithreading-concurrency-performance-optimization",
-    "java/multithreading",
-    "Untitled 1.base",
-    "Excalidraw",
-    "Project-Reactor/code/mycode/udemy/intro/sec02_flux/Lec01FluxIntro.java",
-    "Project-Reactor/code/mycode/udemy/intro/mono/Lec01Mono.java",
     "core-java/programms/Untitled.canvas",
     "Untitled.canvas",
     "Untitled 1.canvas",
