@@ -1,5 +1,6 @@
 # RAG System (My Local AI Document Search)
 
+[[RAG Project Arch]]
 ## Goal
 
 Build a fully local AI system where:
@@ -39,6 +40,7 @@ Spring Boot
     └── Qdrant
 ```
 
+![[Pasted image 20260725180649.png]]
 ---
 
 # Phase 1: Indexing PDFs (One-Time Process)
