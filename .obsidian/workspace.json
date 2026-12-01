@@ -104,9 +104,21 @@
               "icon": "lucide-file",
               "title": "intro"
             }
+          },
+          {
+            "id": "934113c692e9a505",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
+            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -284,7 +296,7 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "96aa3a8612b1331b",
+  "active": "934113c692e9a505",
   "lastOpenFiles": [
     "springboot/anotations/@MappedSuperclass (JPA).md",
     "springboot/Untitled.md",
