@@ -31453,6 +31453,7 @@ Shenandoah
 Sqz
 Sige
 SocketHandler
+SpEL
 Developement
 Data
 DataSource
@@ -35982,6 +35983,7 @@ Conceptually
 Console
 Clv
 Commonly
+Core
 devops
 default
 data

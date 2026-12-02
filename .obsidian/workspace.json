@@ -111,12 +111,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "springboot/ExceptionHandling/@RestControllerAdvice.md",
+                "file": "Links.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "@RestControllerAdvice"
+              "title": "Links"
             }
           }
         ],
@@ -300,6 +300,15 @@
   },
   "active": "934113c692e9a505",
   "lastOpenFiles": [
+    "springboot/_spring-core/Spring Bean Factory and Application Context.md",
+    "springboot/_spring-core/Inversion of control.md",
+    "springboot/_spring-core/Dependency Injection.md",
+    "springboot/swagger/Intro.md",
+    "springboot/jpa/Attribute-converter.md",
+    "Links.md",
+    "springboot/Spring Boot.md",
+    "springboot/@RestControllerAdvice.md",
+    "springboot/ExceptionHandling/@RestControllerAdvice.md",
     "springboot/anotations/@MappedSuperclass (JPA).md",
     "springboot/Untitled.md",
     "springboot/anotations",
@@ -318,14 +327,6 @@
     "java/Streams/Operators/to-array-streams.md",
     "java/Streams/Operators/peek-streams.md",
     "java/Streams/Operators/flatmap-streams.md",
-    "java/Streams/Operators/collect-streams.md",
-    "BACKEND/Jakarta Servlet/16 step 2 - Thread.md",
-    "BACKEND/Jakarta Servlet/14 XML vs Annotations.md",
-    "BACKEND/Jakarta Servlet/11 More about web.xml file.md",
-    "BACKEND/Jakarta Servlet/9.0 J2EE vs JavaEE vs Jakarta EE.md",
-    "BACKEND/Jakarta Servlet/7.0 Development Env 2.md",
-    "BACKEND/Jakarta Servlet/4.0 Web Server vs Web Container.md",
-    "BACKEND/Jakarta Servlet/2.0 Web Dynamics Intro.md",
     "AWS/cloud practitioner/code/s3/coffee.jpg",
     "AWS/cloud practitioner/code/s3/beach.jpg",
     "core-java/Pasted image 20230813084603.png",
