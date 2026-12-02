@@ -109,12 +109,14 @@
             "id": "934113c692e9a505",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.15.1"
+                "file": "springboot/ExceptionHandling/@RestControllerAdvice.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.15.1"
+              "icon": "lucide-file",
+              "title": "@RestControllerAdvice"
             }
           }
         ],
