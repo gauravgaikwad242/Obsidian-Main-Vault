@@ -111,12 +111,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "postgres/intro.md",
-                "mode": "source",
+                "file": "BACKEND/Kafka/Apache Kafka – Architecture & Consumer Groups.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "intro"
+              "title": "Apache Kafka – Architecture & Consumer Groups"
             }
           }
         ],
@@ -300,6 +300,8 @@
   },
   "active": "934113c692e9a505",
   "lastOpenFiles": [
+    "postgres/intro.md",
+    "BACKEND/Kafka/Apache Kafka – Architecture & Consumer Groups.md",
     "postgres/DATATYPE/DATATYPES.md",
     "springboot/jpa/one - to - many.md",
     "Links.md",
@@ -314,7 +316,6 @@
     "springboot/anotations/@MappedSuperclass (JPA).md",
     "springboot/Untitled.md",
     "springboot/anotations",
-    "postgres/intro.md",
     "postgres/table/TABLE_LIFECYCLE.md",
     "postgres/table/_Table.md",
     "postgres/table/MOCK DATA.md",
@@ -326,7 +327,6 @@
     "java/Streams/Operators/min-max-streams.md",
     "java/Streams/Operators/reduce-streams.md",
     "java/Streams/Operators/sorted-stream.md",
-    "java/Streams/Operators/to-array-streams.md",
     "AWS/cloud practitioner/code/s3/coffee.jpg",
     "AWS/cloud practitioner/code/s3/beach.jpg",
     "core-java/Pasted image 20230813084603.png",
